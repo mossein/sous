@@ -1,0 +1,21 @@
+# Build artefacts
+build/
+DerivedData/
+*.xcodeproj
+*.xcworkspace
+
+# XcodeGen cache
+.xcodegen/
+
+# macOS
+.DS_Store
+
+# Swift Package Manager
+.swiftpm/
+.build/
+Package.resolved
+
+# Secrets
+.env
+*.xcuserstate
+xcuserdata/
